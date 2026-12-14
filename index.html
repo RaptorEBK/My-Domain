@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website</title>
+  <meta name="description" content="A simple starter website.">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #1f2a2e;
+      --muted: #5d6b70;
+      --accent: #1f6f78;
+      --line: #dfe4e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14191b;
+        --text: #e8eceb;
+        --muted: #9aa8ab;
+        --accent: #5fb7c0;
+        --line: #2b3538;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem; }
+    header { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; }
+    .brand { font-weight: bold; font-size: 1.1rem; }
+    nav a { margin-left: 1.25rem; color: var(--muted); text-decoration: none; font-family: system-ui, sans-serif; font-size: 0.95rem; }
+    nav a:hover, nav a:focus-visible { color: var(--accent); }
+    h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.1; margin: 4rem 0 1rem; }
+    h2 { font-size: 1.5rem; margin: 3rem 0 0.5rem; }
+    p { margin: 0 0 1rem; }
+    .lead { font-size: 1.25rem; color: var(--muted); }
+    a { color: var(--accent); }
+    .button {
+      display: inline-block; margin-top: 0.5rem; padding: 0.7rem 1.3rem;
+      background: var(--accent); color: var(--bg); text-decoration: none;
+      font-family: system-ui, sans-serif; font-weight: 600; border-radius: 6px;
+    }
+    .button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    footer { margin-top: 5rem; padding: 1.5rem 0; border-top: 1px solid var(--line); color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="brand">My Website</span>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Hello, and welcome.</h1>
+    <p class="lead">This is the start of my website. I'm still building it, so check back soon.</p>
+    <a class="button" href="#contact">Get in touch</a>
+
+    <h2 id="about">About</h2>
+    <p>Write a few sentences here about who you are, what this site is for, or what you're working on.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>The best way to reach me is by email at <a href="mailto:you@example.com">you@example.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Your Name</div>
+  </footer>
+</body>
+</html>
